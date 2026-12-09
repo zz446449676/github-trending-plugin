@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub trending digest",
+    "description": "Fetches GitHub trending repositories (daily, weekly, monthly) through two agent tools plus a right-sidebar panel, and gathers repo details so the agent can summarize each repository in Chinese.",
+    "detail": "docs/DETAIL.md"
+  }
+}

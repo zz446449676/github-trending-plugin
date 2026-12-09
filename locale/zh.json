@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub 热榜速读",
+    "description": "抓取 GitHub 日榜、周榜、月榜热门仓库：提供两个对话工具（榜单抓取、仓库详情聚合）和右侧栏面板，帮助用极短时间筛选和了解优秀仓库。",
+    "detail": "docs/DETAIL.md"
+  }
+}

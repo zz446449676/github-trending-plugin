@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "title": {
+    "en": "zz446449676 DSH plugins",
+    "zh": "zz446449676 的 DSH 插件"
+  },
+  "description": {
+    "en": "Community plugins for DeepSeek Harness",
+    "zh": "DeepSeek Harness 社区插件"
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "github-trending-plugin",
+      "title": {
+        "en": "GitHub trending digest",
+        "zh": "GitHub 热榜速读"
+      },
+      "description": {
+        "en": "Read GitHub trending fast: daily/weekly/monthly lists, two agent tools, a right-sidebar panel, and one-click AI digests in Chinese. Data is fetched once per day and cached; the panel digests every repository with highlights, features, use cases, and getting-started.",
+        "zh": "用极短的时间阅读和过滤 GitHub 热榜：日/周/月榜前 10 仓库，两个对话工具 + 右侧栏面板 + 一键 AI 中文解读（亮点/简介/功能/场景/上手/注意）。榜单每天只抓取一次并持久化缓存，AI 解读按仓库缓存 24 小时。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZDM3NTAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTcxYzJjIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNCIgZmlsbD0idXJsKCNnKSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMTMgNDIgTDI0IDMwIEwzMSAzNyBMNDcgMTkiIHN0cm9rZT0iIzRhZGU4MCIgc3Ryb2tlLXdpZHRoPSI0LjUiLz4KICAgIDxwYXRoIGQ9Ik00NyAxOSBoOSBNNDcgMTkgdjkiIHN0cm9rZT0iIzRhZGU4MCIgc3Ryb2tlLXdpZHRoPSI0LjUiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2Y5NzMxNiI+CiAgICA8Y2lyY2xlIGN4PSIxNCIgY3k9IjUwIiByPSIzIi8+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjUwIiByPSIzIi8+CiAgICA8Y2lyY2xlIGN4PSIzNCIgY3k9IjUwIiByPSIzIi8+CiAgICA8Y2lyY2xlIGN4PSI0NCIgY3k9IjUwIiByPSIzIi8+CiAgPC9nPgo8L3N2Zz4K",
+      "author": "zz446449676",
+      "homepage": "https://github.com/zz446449676/github-trending-plugin",
+      "repository": {
+        "url": "https://github.com/zz446449676/github-trending-plugin"
+      },
+      "metadata": {
+        "keywords": [
+          "github",
+          "trending",
+          "digest",
+          "hot-list"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1796808466,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ]
+    }
+  ]
+}
