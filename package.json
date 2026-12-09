@@ -1,6 +1,6 @@
 {
   "name": "github-trending-plugin",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "GitHub trending digest for DeepSeek Harness: daily/weekly/monthly trending lists, two agent tools, a right-sidebar panel, and one-click AI digests in Chinese",
   "license": "MIT",
   "author": "zz446449676",
@@ -36,11 +36,15 @@
     "icon.svg"
   ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,
-      "inject": ["@deepseek-ai/dsh-client-ui-sidebar-right"]
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
     }
   }
 }
