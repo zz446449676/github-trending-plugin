@@ -12,14 +12,14 @@
  */
 
 window.__ModuleLoader__.load({
-  id: '@local/github-trending',
+  id: 'github-trending-plugin',
   factory(require) {
     const React = require('react')
     const h = React.createElement
     const { useState, useEffect, useCallback, useRef } = React
 
     const NS = 'githubTrending'
-    const PANEL_ID = '@local/github-trending/panel'
+    const PANEL_ID = 'github-trending-plugin/panel'
     const TAB_KIND = 'github-trending'
     const ROUTE = '/api/plugins/github-trending/list'
     const ROUTE_AI = '/api/plugins/github-trending/ai-digest'

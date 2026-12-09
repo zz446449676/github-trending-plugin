@@ -1,4 +1,4 @@
 - insert:
     - id: github-trending
-      name: '@local/github-trending'
+      name: 'github-trending-plugin'
       config: {}
